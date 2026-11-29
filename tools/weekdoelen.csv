@@ -24,16 +24,6 @@ id,week,week_label,thema,type,vak,doel
 2026-11-23-6b13409f,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Mijlpaal,Anatomie I,wo 25 + vr 27/11 practica (inschrijven via AA)
 2026-11-23-2da0ac24,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Mijlpaal,Histologie,do 26/11 oefenzitting
 2026-11-23-bd20d4ee,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Mijlpaal,Anatomie I,di 24/11 studiecentrum anatomie (9–12u)
-2026-11-23-d88b3ffd,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Verwerken,Histologie,H3 (uit W47)
-2026-11-23-093e0db2,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Verwerken,Histologie,H4 (uit W47)
-2026-11-23-a23d0b00,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Verwerken,Histologie,H6
-2026-11-23-155e69df,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Verwerken,Histologie,H7
-2026-11-23-1675ec7f,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Verwerken,Histologie,H8
-2026-11-23-ac52fff8,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Verwerken,Histologie,H9
-2026-11-23-7302e173,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Verwerken,Celbiologie,H3.1
-2026-11-23-3b5fbd9b,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Verwerken,Celbiologie,H3.2
-2026-11-23-e6ba845d,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Verwerken,Celbiologie,H3.3
-2026-11-23-19cb40db,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Verwerken,Celbiologie,H3.4
 2026-11-23-ec64af4f,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Bijhouden,Alle,Nieuwe lessen: SV + Anki binnen 48u
 2026-11-23-9c376c12,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Bijhouden,Alle,Transcripties maken van alle lesopnames tot nu toe
 2026-11-23-a9957983,2026-11-23,W48 · 23 nov – 29 nov,Histo afwerken + celbie transport,Bijhouden,Anatomie I,Les van woensdag inhalen + samenvatten (wacht op lesopname)
@@ -54,7 +44,7 @@ id,week,week_label,thema,type,vak,doel
 2026-11-30-88ca3afa,2026-11-30,W49 · 30 nov – 6 dec,Celbie + moleculaire biologie,Verwerken,Biochemie,H17
 2026-11-30-ec64af4f,2026-11-30,W49 · 30 nov – 6 dec,Celbie + moleculaire biologie,Bijhouden,Alle,Nieuwe lessen: SV + Anki binnen 48u
 2026-11-30-d1524045,2026-11-30,W49 · 30 nov – 6 dec,Celbie + moleculaire biologie,Bijhouden,Biochemie,Extra les vr 4/12 (8u): SV + Anki
-2026-11-30-f6c3f45a,2026-11-30,W49 · 30 nov – 6 dec,Celbie + moleculaire biologie,Anki,Alle,960 nieuwe kaarten (Ana 217 · Histo 96 · Celbie 280 · Biochem 222 · Psycho 145)
+2026-11-30-f6c3f45a,2026-11-30,W49 · 30 nov – 6 dec,Celbie + moleculaire biologie,Anki,Alle,1407 nieuwe kaarten (Ana 318 · Histo 141 · Celbie 410 · Biochem 325 · Psycho 213)
 2026-12-07-8d87b72c,2026-12-07,W50 · 7 dec – 13 dec,Proefexamens + psycho deel I,Mijlpaal,Celbiologie,ma 7/12 of di 8/12 formatieve toets H4–H8
 2026-12-07-5031a96c,2026-12-07,W50 · 7 dec – 13 dec,Proefexamens + psycho deel I,Mijlpaal,Vaardigheden,di 8/12 deadline verpleegkundestage
 2026-12-07-2b10a78c,2026-12-07,W50 · 7 dec – 13 dec,Proefexamens + psycho deel I,Mijlpaal,Vaardigheden,zo 13/12 deadline e-learnings
@@ -72,7 +62,7 @@ id,week,week_label,thema,type,vak,doel
 2026-12-07-4665d91f,2026-12-07,W50 · 7 dec – 13 dec,Proefexamens + psycho deel I,Verwerken,Psychologie voor artsen,D1 L4
 2026-12-07-12a462df,2026-12-07,W50 · 7 dec – 13 dec,Proefexamens + psycho deel I,Verwerken,Psychologie voor artsen,D1 L5
 2026-12-07-ec64af4f,2026-12-07,W50 · 7 dec – 13 dec,Proefexamens + psycho deel I,Bijhouden,Alle,Nieuwe lessen: SV + Anki binnen 48u
-2026-12-07-f6c3f45a,2026-12-07,W50 · 7 dec – 13 dec,Proefexamens + psycho deel I,Anki,Alle,674 nieuwe kaarten (Ana 153 · Histo 68 · Celbie 198 · Biochem 153 · Psycho 102)
+2026-12-07-f6c3f45a,2026-12-07,W50 · 7 dec – 13 dec,Proefexamens + psycho deel I,Anki,Alle,1120 nieuwe kaarten (Ana 254 · Histo 113 · Celbie 329 · Biochem 254 · Psycho 170)
 2026-12-14-8bc03f52,2026-12-14,W51 · 14 dec – 20 dec,Laatste lesweek,Mijlpaal,Celbiologie,ma 14 + di 15/12 herhalingslessen
 2026-12-14-0e495d8d,2026-12-14,W51 · 14 dec – 20 dec,Laatste lesweek,Mijlpaal,Biochemie,wo 16/12 werkzitting 6
 2026-12-14-b381abf8,2026-12-14,W51 · 14 dec – 20 dec,Laatste lesweek,Mijlpaal,Anatomie I,wo 16/12 laatste ana-les
@@ -87,6 +77,7 @@ id,week,week_label,thema,type,vak,doel
 2026-12-14-85d94db9,2026-12-14,W51 · 14 dec – 20 dec,Laatste lesweek,Verwerken,Psychologie voor artsen,D2 L2
 2026-12-14-f9540d6d,2026-12-14,W51 · 14 dec – 20 dec,Laatste lesweek,Verwerken,Psychologie voor artsen,D2 L3
 2026-12-14-83a7b918,2026-12-14,W51 · 14 dec – 20 dec,Laatste lesweek,Verwerken,Psychologie voor artsen,D2 L4
+2026-12-14-d88b3ffd,2026-12-14,W51 · 14 dec – 20 dec,Laatste lesweek,Verwerken,Histologie,H3 (uit W47)
 2026-12-14-2c783fc1,2026-12-14,W51 · 14 dec – 20 dec,Laatste lesweek,Bijhouden,Alle,Tegen zo 20/12 ALLE SV + decks klaar (ook biochem H25)
 2026-12-14-f6c3f45a,2026-12-14,W51 · 14 dec – 20 dec,Laatste lesweek,Anki,Alle,817 nieuwe kaarten (Ana 190 · Histo 82 · Celbie 239 · Biochem 184 · Psycho 122)
 2026-12-21-61c1e84c,2026-12-21,W52 · 21 dec – 27 dec,Blok: anatomie,Mijlpaal,Alle,vr 25/12 Kerstmis: vrij
@@ -113,11 +104,20 @@ id,week,week_label,thema,type,vak,doel
 2026-12-28-36d9496e,2026-12-28,W53 · 28 dec – 3 jan,Blok: celbie H6–H8 + ana afronden,Verwerken,Celbiologie,H7
 2026-12-28-d3f09d6c,2026-12-28,W53 · 28 dec – 3 jan,Blok: celbie H6–H8 + ana afronden,Verwerken,Celbiologie,H8
 2026-12-28-40ca2360,2026-12-28,W53 · 28 dec – 3 jan,Blok: celbie H6–H8 + ana afronden,Verwerken,Anatomie I,Oefenexamen ana + histo (studocu)
+2026-12-28-093e0db2,2026-12-28,W53 · 28 dec – 3 jan,Blok: celbie H6–H8 + ana afronden,Verwerken,Histologie,H4 (uit W47)
+2026-12-28-99155b2d,2026-12-28,W53 · 28 dec – 3 jan,Blok: celbie H6–H8 + ana afronden,Verwerken,Histologie,H6 (uit W48)
+2026-12-28-1774c65a,2026-12-28,W53 · 28 dec – 3 jan,Blok: celbie H6–H8 + ana afronden,Verwerken,Histologie,H7 (uit W48)
+2026-12-28-5a64e2a7,2026-12-28,W53 · 28 dec – 3 jan,Blok: celbie H6–H8 + ana afronden,Verwerken,Histologie,H8 (uit W48)
+2026-12-28-eafccfb9,2026-12-28,W53 · 28 dec – 3 jan,Blok: celbie H6–H8 + ana afronden,Verwerken,Histologie,H9 (uit W48)
 2026-12-28-f6c3f45a,2026-12-28,W53 · 28 dec – 3 jan,Blok: celbie H6–H8 + ana afronden,Anki,Alle,754 nieuwe kaarten (Ana 198 · Histo 88 · Celbie 211 · Biochem 155 · Psycho 102)
 2027-01-04-c94a61c1,2027-01-04,W1 · 4 jan – 10 jan,"Examen ana/histo, dan celbie",Mijlpaal,Anatomie I,do 7/1 EXAMEN anatomie + histologie
 2027-01-04-b599da43,2027-01-04,W1 · 4 jan – 10 jan,"Examen ana/histo, dan celbie",Verwerken,Anatomie I,"ma–di: volledige herhaling ana + histo, zwakke punten"
 2027-01-04-0a6ddd88,2027-01-04,W1 · 4 jan – 10 jan,"Examen ana/histo, dan celbie",Verwerken,Celbiologie,vr–zo: herhaling H1–H8
 2027-01-04-04b72845,2027-01-04,W1 · 4 jan – 10 jan,"Examen ana/histo, dan celbie",Verwerken,Celbiologie,Proefexamen 1 en 2 opnieuw maken
+2027-01-04-168a8099,2027-01-04,W1 · 4 jan – 10 jan,"Examen ana/histo, dan celbie",Verwerken,Celbiologie,H3.1 (uit W48)
+2027-01-04-069d94af,2027-01-04,W1 · 4 jan – 10 jan,"Examen ana/histo, dan celbie",Verwerken,Celbiologie,H3.2 (uit W48)
+2027-01-04-c4057da3,2027-01-04,W1 · 4 jan – 10 jan,"Examen ana/histo, dan celbie",Verwerken,Celbiologie,H3.3 (uit W48)
+2027-01-04-72f4b219,2027-01-04,W1 · 4 jan – 10 jan,"Examen ana/histo, dan celbie",Verwerken,Celbiologie,H3.4 (uit W48)
 2027-01-04-f6c3f45a,2027-01-04,W1 · 4 jan – 10 jan,"Examen ana/histo, dan celbie",Anki,Alle,690 nieuwe kaarten (Celbie 270 · Biochem 256 · Psycho 164)
 2027-01-11-c2adb968,2027-01-11,W2 · 11 jan – 17 jan,"Examen celbie, dan biochem",Mijlpaal,Celbiologie,di 12/1 EXAMEN celbiologie
 2027-01-11-16036f15,2027-01-11,W2 · 11 jan – 17 jan,"Examen celbie, dan biochem",Verwerken,Celbiologie,ma: rekenvragen + formularium

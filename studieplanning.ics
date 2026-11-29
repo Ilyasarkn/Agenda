@@ -25,7 +25,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:week-2026-11-09@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261116
 TRANSP:TRANSPARENT
@@ -38,7 +38,7 @@ DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Biochem: H1\,
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2026-11-15@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261115T210000
 DTEND;TZID=Europe/Brussels:20261115T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -47,7 +47,7 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2026-11-16@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261123
 TRANSP:TRANSPARENT
@@ -61,7 +61,7 @@ DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Histo: H1\n
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2026-11-22@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261122T210000
 DTEND;TZID=Europe/Brussels:20261122T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -70,23 +70,21 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2026-11-23@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261130
 TRANSP:TRANSPARENT
 SUMMARY:W48 · Histo afwerken + celbie transport
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Histo: H3 (ui
- t W47)\, H4 (uit W47)\, H6\, H7\, H8\, H9\n• Celbie: H3.1\, H3.2\, H3.3\
- , H3.4\n\nBIJHOUDEN\n• Nieuwe lessen: SV + Anki binnen 48u\n• Transcri
- pties maken van alle lesopnames tot nu toe\n• Ana: Les van woensdag inha
- len + samenvatten (wacht op lesopname)\n• Psycho: Les van dinsdag inhale
- n + samenvatten (wacht op lesopname)\n\nANKI\n• 988 nieuwe kaarten (Ana 
- 223 · Histo 99 · Celbie 289 · Biochem 228 · Psycho 149)\n\nAfvinken in
-  je dashboard "Samenvattingen & Anki — Bach 1".
+DESCRIPTION:BIJHOUDEN\n• Nieuwe lessen: SV + Anki binnen 48u\n• Transcr
+ ipties maken van alle lesopnames tot nu toe\n• Ana: Les van woensdag inh
+ alen + samenvatten (wacht op lesopname)\n• Psycho: Les van dinsdag inhal
+ en + samenvatten (wacht op lesopname)\n\nANKI\n• 988 nieuwe kaarten (Ana
+  223 · Histo 99 · Celbie 289 · Biochem 228 · Psycho 149)\n\nAfvinken i
+ n je dashboard "Samenvattingen & Anki — Bach 1".
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2026-11-29@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261129T210000
 DTEND;TZID=Europe/Brussels:20261129T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -95,7 +93,7 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2026-11-30@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -103,13 +101,13 @@ SUMMARY:W49 · Celbie + moleculaire biologie
 DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Histo: H5 (ui
  t W47)\n• Celbie: H3.5\, H3.6\, H3.7\, H3.8\, H4.1\, H4.2\, H4.3\n• Bi
  ochem: H16\, H17\n\nBIJHOUDEN\n• Nieuwe lessen: SV + Anki binnen 48u\n
- • Biochem: Extra les vr 4/12 (8u): SV + Anki\n\nANKI\n• 960 nieuwe kaa
- rten (Ana 217 · Histo 96 · Celbie 280 · Biochem 222 · Psycho 145)\n\nA
- fvinken in je dashboard "Samenvattingen & Anki — Bach 1".
+ • Biochem: Extra les vr 4/12 (8u): SV + Anki\n\nANKI\n• 1407 nieuwe ka
+ arten (Ana 318 · Histo 141 · Celbie 410 · Biochem 325 · Psycho 213)\n\
+ nAfvinken in je dashboard "Samenvattingen & Anki — Bach 1".
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2026-12-06@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261206T210000
 DTEND;TZID=Europe/Brussels:20261206T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -118,7 +116,7 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2026-12-07@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -126,13 +124,13 @@ SUMMARY:W50 · Proefexamens + psycho deel I
 DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Celbie: H2 (u
  it W47)\, H5.1\, H5.2\, H5.3\, H5.4\n• Psycho: D1 L1\, D1 L2\, D1 L3\, D
  1 L4\, D1 L5\n\nBIJHOUDEN\n• Nieuwe lessen: SV + Anki binnen 48u\n\nANKI
- \n• 674 nieuwe kaarten (Ana 153 · Histo 68 · Celbie 198 · Biochem 153
-  · Psycho 102)\n\nAfvinken in je dashboard "Samenvattingen & Anki — Bac
- h 1".
+ \n• 1120 nieuwe kaarten (Ana 254 · Histo 113 · Celbie 329 · Biochem 2
+ 54 · Psycho 170)\n\nAfvinken in je dashboard "Samenvattingen & Anki — B
+ ach 1".
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2026-12-13@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261213T210000
 DTEND;TZID=Europe/Brussels:20261213T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -141,21 +139,21 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2026-12-14@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:W51 · Laatste lesweek
 DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Biochem: H9 (
  uit W46)\, H10 (uit W46)\, H18\, H19\, H20\n• Psycho: D2 L1\, D2 L2\, D2
-  L3\, D2 L4\n\nBIJHOUDEN\n• Tegen zo 20/12 ALLE SV + decks klaar (ook bi
- ochem H25)\n\nANKI\n• 817 nieuwe kaarten (Ana 190 · Histo 82 · Celbie 
- 239 · Biochem 184 · Psycho 122)\n\nAfvinken in je dashboard "Samenvattin
- gen & Anki — Bach 1".
+  L3\, D2 L4\n• Histo: H3 (uit W47)\n\nBIJHOUDEN\n• Tegen zo 20/12 ALLE
+  SV + decks klaar (ook biochem H25)\n\nANKI\n• 817 nieuwe kaarten (Ana 1
+ 90 · Histo 82 · Celbie 239 · Biochem 184 · Psycho 122)\n\nAfvinken in 
+ je dashboard "Samenvattingen & Anki — Bach 1".
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2026-12-20@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261220T210000
 DTEND;TZID=Europe/Brussels:20261220T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -164,7 +162,7 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2026-12-21@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -177,7 +175,7 @@ DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Ana: M1\, M2
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2026-12-27@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261227T210000
 DTEND;TZID=Europe/Brussels:20261227T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -186,7 +184,7 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2026-12-28@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
@@ -194,14 +192,15 @@ SUMMARY:W53 · Blok: celbie H6–H8 + ana afronden
 DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Ana: M4 biome
  chanica\, Functionele anatomie rug\, Functionele anatomie hals/nek\, Lesse
  n Vander Poorten (hoofd-hals?)\, Lessen Wolthuis (buik/thorax?)\, Les 16/1
- 2\, Oefenexamen ana + histo (studocu)\n• Celbie: H6\, H7\, H8\n\nANKI\n
- • 754 nieuwe kaarten (Ana 198 · Histo 88 · Celbie 211 · Biochem 155 
- · Psycho 102)\n\nAfvinken in je dashboard "Samenvattingen & Anki — Bach
-  1".
+ 2\, Oefenexamen ana + histo (studocu)\n• Celbie: H6\, H7\, H8\n• Histo
+ : H4 (uit W47)\, H6 (uit W48)\, H7 (uit W48)\, H8 (uit W48)\, H9 (uit W48)
+ \n\nANKI\n• 754 nieuwe kaarten (Ana 198 · Histo 88 · Celbie 211 · Bio
+ chem 155 · Psycho 102)\n\nAfvinken in je dashboard "Samenvattingen & Anki
+  — Bach 1".
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2027-01-03@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20270103T210000
 DTEND;TZID=Europe/Brussels:20270103T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -210,20 +209,21 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2027-01-04@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270111
 TRANSP:TRANSPARENT
 SUMMARY:W1 · Examen ana/histo\, dan celbie
 DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Ana: ma–di:
   volledige herhaling ana + histo\, zwakke punten\n• Celbie: vr–zo: her
- haling H1–H8\, Proefexamen 1 en 2 opnieuw maken\n\nANKI\n• 690 nieuwe 
- kaarten (Celbie 270 · Biochem 256 · Psycho 164)\n\nAfvinken in je dashbo
- ard "Samenvattingen & Anki — Bach 1".
+ haling H1–H8\, Proefexamen 1 en 2 opnieuw maken\, H3.1 (uit W48)\, H3.2 
+ (uit W48)\, H3.3 (uit W48)\, H3.4 (uit W48)\n\nANKI\n• 690 nieuwe kaarte
+ n (Celbie 270 · Biochem 256 · Psycho 164)\n\nAfvinken in je dashboard "S
+ amenvattingen & Anki — Bach 1".
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2027-01-10@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20270110T210000
 DTEND;TZID=Europe/Brussels:20270110T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -232,7 +232,7 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2027-01-11@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -244,7 +244,7 @@ DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Celbie: ma: r
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2027-01-17@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20270117T210000
 DTEND;TZID=Europe/Brussels:20270117T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -253,7 +253,7 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2027-01-18@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
@@ -265,7 +265,7 @@ DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Biochem: Oefe
 END:VEVENT
 BEGIN:VEVENT
 UID:review-2027-01-24@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20270124T210000
 DTEND;TZID=Europe/Brussels:20270124T213000
 SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
@@ -274,7 +274,7 @@ DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
 END:VEVENT
 BEGIN:VEVENT
 UID:week-2027-01-25@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -285,7 +285,7 @@ DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Psycho: ma: o
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-24-1800@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261124T180000
 DTEND;TZID=Europe/Brussels:20261124T200000
 SUMMARY:📚 Rechtenbib – Zaal 1A seat 25
@@ -294,7 +294,7 @@ DESCRIPTION:KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 wee
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-25-1200@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261125T120000
 DTEND;TZID=Europe/Brussels:20261125T140000
 SUMMARY:📚 Désiré Collen – Leeszaal seat 231
@@ -303,7 +303,7 @@ DESCRIPTION:KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 wee
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-26-1800@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261126T180000
 DTEND;TZID=Europe/Brussels:20261126T220000
 SUMMARY:📚 Rechtenbib – Zaal 1B seat 41
@@ -312,7 +312,7 @@ DESCRIPTION:KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 wee
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-30-1300@studieplanning-ilyas
-DTSTAMP:20261124T203836Z
+DTSTAMP:20261129T211511Z
 DTSTART;TZID=Europe/Brussels:20261130T130000
 DTEND;TZID=Europe/Brussels:20261130T210000
 SUMMARY:📚 Désiré Collen – Leeszaal seat 228
