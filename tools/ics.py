@@ -1,42 +1,30 @@
-import os
+import os,csv,datetime as dt
 HERE=os.path.dirname(os.path.abspath(__file__))
-import csv,datetime as dt,collections
-rows=list(csv.DictReader(open(os.path.join(HERE,'weekdoelen.csv'))))
-SHORT={'Anatomie I':'Ana','Histologie':'Histo','Celbiologie':'Celbie','Biochemie':'Biochem','Psychologie voor artsen':'Psycho'}
+# Bron: tools/dagplanning.csv (1 rij per dag). Elke dag wordt 1 hele-dag-event.
+rows=list(csv.DictReader(open(os.path.join(HERE,'dagplanning.csv'),encoding='utf-8')))
 def esc(s): return s.replace('\\','\\\\').replace(';',r'\;').replace(',',r'\,').replace('\n',r'\n')
 stamp=dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
-W=collections.OrderedDict()
-for r in rows: W.setdefault(r['week'],[]).append(r)
 ev=[]
 def add(uid,summary,desc,start=None,end=None,s=None,e=None):
     L=['BEGIN:VEVENT',f'UID:{uid}@studieplanning-ilyas',f'DTSTAMP:{stamp}']
     if s is None: L+=[f'DTSTART;VALUE=DATE:{start:%Y%m%d}',f'DTEND;VALUE=DATE:{end:%Y%m%d}','TRANSP:TRANSPARENT']
     else: L+=[f'DTSTART;TZID=Europe/Brussels:{s:%Y%m%dT%H%M%S}',f'DTEND;TZID=Europe/Brussels:{e:%Y%m%dT%H%M%S}']
     L+=[f'SUMMARY:{esc(summary)}',f'DESCRIPTION:{esc(desc)}','END:VEVENT']; ev.append(L)
-for wk,gs in W.items():
-    m=dt.date.fromisoformat(wk); wn=gs[0]['week_label'].split(' · ')[0]
-    parts=[]
-    ms=[(SHORT[g['vak']]+': ' if g['vak'] in SHORT else '')+g['doel'] for g in gs if g['type']=='Mijlpaal']
-    vw=[g for g in gs if g['type']=='Verwerken']
-    if vw:
-        byv=collections.OrderedDict()
-        for g in vw: byv.setdefault(g['vak'],[]).append(g['doel'])
-        parts.append('VERWERKEN (samenvatting + vragen van Claude)\n'+'\n'.join(f"• {SHORT.get(v,v)}: {', '.join(x)}" for v,x in byv.items()))
-    bh=[g for g in gs if g['type']=='Bijhouden']
-    if bh: parts.append('BIJHOUDEN\n'+'\n'.join('• '+(SHORT[g['vak']]+': ' if g['vak'] in SHORT else '')+g['doel'] for g in bh))
-    an=[g['doel'] for g in gs if g['type']=='Anki']
-    if an: parts.append('ANKI\n• '+an[0])
-    parts.append('Afvinken in je dashboard "Samenvattingen & Anki — Bach 1".')
-    add(f'week-{wk}',f"{wn} · {gs[0]['thema']}",'\n\n'.join(parts),m,m+dt.timedelta(7))
-    sun=m+dt.timedelta(6)
-    if sun<=dt.date(2027,1,24):
-        add(f'review-{sun}','Weekreview: verwerkte hoofdstukken afvinken','Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u13 herplant Claude automatisch wat bleef liggen.',s=dt.datetime(sun.year,sun.month,sun.day,21,0),e=dt.datetime(sun.year,sun.month,sun.day,21,30))
+BLOK=(dt.date(2026,12,19),dt.date(2027,1,6))
+for r in rows:
+    d=dt.date.fromisoformat(r['datum'])
+    parts=['STUDEREN\n'+'\n'.join('- '+t for t in r['taken'].split('|'))]
+    parts.append('ANKI NIEUW\n'+r['anki'])
+    if BLOK[0]<=d<=BLOK[1]: parts.append('ONDERHOUD (45 min)\nHerhalingen celbie, biochem en psycho + 20 nieuwe psycho-kaarten')
+    if r['vast']: parts.append('VAST VANDAAG\n'+r['vast'])
+    parts.append('Methode: eerst de samenvatting leren, dan de Anki van dat hoofdstuk als test.')
+    add(f'dag-{d}',r['titel'],'\n\n'.join(parts),d,d+dt.timedelta(1))
 # KURT-bibreservaties (tools/bibmomenten.csv)
 bp=os.path.join(HERE,'bibmomenten.csv')
 if os.path.exists(bp):
     for b in csv.DictReader(open(bp,encoding='utf-8')):
         d=dt.date.fromisoformat(b['datum']); h1,m1=map(int,b['start'].split(':')); h2,m2=map(int,b['eind'].split(':'))
-        add(f"bib-{b['datum']}-{b['start'].replace(':','')}",f"📚 {b['bib']} – {b['plek']}",f"KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 week ban).\n{b['adres']}",s=dt.datetime(d.year,d.month,d.day,h1,m1),e=dt.datetime(d.year,d.month,d.day,h2,m2))
+        add(f"bib-{b['datum']}-{b['start'].replace(':','')}",f"{b['bib']} – {b['plek']}",f"KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 week ban).\n{b['adres']}",s=dt.datetime(d.year,d.month,d.day,h1,m1),e=dt.datetime(d.year,d.month,d.day,h2,m2))
 tz="""BEGIN:VTIMEZONE
 TZID:Europe/Brussels
 BEGIN:STANDARD

@@ -24,298 +24,687 @@ TZNAME:CEST
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:week-2026-11-09@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261116
+UID:dag-2026-12-01@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
 TRANSP:TRANSPARENT
-SUMMARY:W46 · Proefexamenweek
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Biochem: H1\,
-  H2\, H3\, H5\, H6\n\nBIJHOUDEN\n• Celbie: SV + Anki H5.3 en H5.4\n• A
- na: Les vr 13/11: SV + Anki\n\nANKI\n• 448 nieuwe kaarten (Ana 99 · His
- to 45 · Celbie 132 · Biochem 104 · Psycho 68)\n\nAfvinken in je dashboa
- rd "Samenvattingen & Anki — Bach 1".
+SUMMARY:Celbie H1 + H2 deel 1
+DESCRIPTION:STUDEREN\n- Celbie H1 de cel (1\,5u)\n- Celbie H2 biomembranen 
+ deel 1 (1\,5u)\n\nANKI NIEUW\nCelbie H1: 187\n\nVAST VANDAAG\n13u30 celbie
+ -WZ2 · 15u30 psycho\n\nMethode: eerst de samenvatting leren\, dan de Anki
+  van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2026-11-15@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20261115T210000
-DTEND;TZID=Europe/Brussels:20261115T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
-END:VEVENT
-BEGIN:VEVENT
-UID:week-2026-11-16@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261123
+UID:dag-2026-12-02@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 TRANSP:TRANSPARENT
-SUMMARY:W47 · Histo + celbie starten
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Histo: H1\n
- • Celbie: H1\n\nBIJHOUDEN\n• Histo: H9 zenuwweefsel (les 10/11): SV + 
- Anki\n• Ana: Nieuwe lessen Vander Poorten (wo 18 + vr 20/11): SV + Anki\
- n• Nieuwe lessen: SV + Anki binnen 48u\n\nANKI\n• 706 nieuwe kaarten (
- Ana 159 · Histo 71 · Celbie 206 · Biochem 164 · Psycho 106)\n\nAfvinke
- n in je dashboard "Samenvattingen & Anki — Bach 1".
+SUMMARY:Celbie H2 + H3.1
+DESCRIPTION:STUDEREN\n- Celbie H2 af (1\,5u)\n- Celbie H3.1 diffusie + Fick
+  (2\,5u)\n\nANKI NIEUW\nCelbie H2: 248\n\nVAST VANDAAG\n8u15 ana FA rug ·
+  10u45 biochem · avond bezet\n\nMethode: eerst de samenvatting leren\, da
+ n de Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2026-11-22@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20261122T210000
-DTEND;TZID=Europe/Brussels:20261122T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
-END:VEVENT
-BEGIN:VEVENT
-UID:week-2026-11-23@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261130
+UID:dag-2026-12-03@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
 TRANSP:TRANSPARENT
-SUMMARY:W48 · Histo afwerken + celbie transport
-DESCRIPTION:BIJHOUDEN\n• Nieuwe lessen: SV + Anki binnen 48u\n• Transcr
- ipties maken van alle lesopnames tot nu toe\n• Ana: Les van woensdag inh
- alen + samenvatten (wacht op lesopname)\n• Psycho: Les van dinsdag inhal
- en + samenvatten (wacht op lesopname)\n\nANKI\n• 988 nieuwe kaarten (Ana
-  223 · Histo 99 · Celbie 289 · Biochem 228 · Psycho 149)\n\nAfvinken i
- n je dashboard "Samenvattingen & Anki — Bach 1".
+SUMMARY:Biochem H1 + H2
+DESCRIPTION:STUDEREN\n- Biochem H1 (1\,5u)\n- Biochem H2 (2u)\n\nANKI NIEUW
+ \nCelbie H3.1: 132 · psycho 20\n\nVAST VANDAAG\n9u45 psycho (roken) · 12
+ u histo-oefenzitting (live gaan\, geen opname)\n\nMethode: eerst de samenv
+ atting leren\, dan de Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2026-11-29@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20261129T210000
-DTEND;TZID=Europe/Brussels:20261129T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
+UID:dag-2026-12-04@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Celbie H3.2 + H3.3
+DESCRIPTION:STUDEREN\n- Celbie H3.2 gefaciliteerde diffusie (1\,5u)\n- Celb
+ ie H3.3 primair actief transport (2u)\n\nANKI NIEUW\nCelbie H3.2: 166 · p
+ sycho 20\n\nVAST VANDAAG\n8u biochem · 9u45 biochem-WZ5 · 11u30 celbie-W
+ Z3\n\nMethode: eerst de samenvatting leren\, dan de Anki van dat hoofdstuk
+  als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:week-2026-11-30@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;VALUE=DATE:20261130
+UID:dag-2026-12-05@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Scouts: enkel Anki
+DESCRIPTION:STUDEREN\n- Geen studie\n\nANKI NIEUW\nCelbie H3.3: 155 · psyc
+ ho 20\n\nVAST VANDAAG\nScouts\n\nMethode: eerst de samenvatting leren\, da
+ n de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-06@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
-SUMMARY:W49 · Celbie + moleculaire biologie
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Histo: H5 (ui
- t W47)\n• Celbie: H3.5\, H3.6\, H3.7\, H3.8\, H4.1\, H4.2\, H4.3\n• Bi
- ochem: H16\, H17\n\nBIJHOUDEN\n• Nieuwe lessen: SV + Anki binnen 48u\n
- • Biochem: Extra les vr 4/12 (8u): SV + Anki\n\nANKI\n• 1407 nieuwe ka
- arten (Ana 318 · Histo 141 · Celbie 410 · Biochem 325 · Psycho 213)\n\
- nAfvinken in je dashboard "Samenvattingen & Anki — Bach 1".
+SUMMARY:Celbie H3.4 + H3.5
+DESCRIPTION:STUDEREN\n- Celbie H3.4 secundair actief transport (2u)\n- Celb
+ ie H3.5 ionkanalen\, Nernst (3u)\n\nANKI NIEUW\nCelbie H3.4 + H3.5: 145 ·
+  psycho 20\n\nVAST VANDAAG\n's avonds terug naar Leuven\n\nMethode: eerst 
+ de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2026-12-06@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20261206T210000
-DTEND;TZID=Europe/Brussels:20261206T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
-END:VEVENT
-BEGIN:VEVENT
-UID:week-2026-12-07@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+UID:dag-2026-12-07@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
 DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Celbie H3.6 + Biochem H3 deel 1
+DESCRIPTION:STUDEREN\n- Celbie H3.6 selectiviteit en schakeling (1\,5u)\n- 
+ Biochem H3 macromoleculen deel 1 (2\,5u)\n\nANKI NIEUW\nCelbie H3.6: 71 ·
+  psycho 20\n\nVAST VANDAAG\n9u biochem · 10u30 celbie-HC (H8.2) · 12u va
+ ardigheden\n\nMethode: eerst de samenvatting leren\, dan de Anki van dat h
+ oofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-08@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Formatieve toets celbie als diagnose
+DESCRIPTION:STUDEREN\n- Toets zonder voorbereiding doen en screenshots van 
+ alle vragen nemen (oefenmateriaal voor 11/1)\n- Verder niets zwaars\n\nANK
+ I NIEUW\npsycho 20 + herhalingen\n\nVAST VANDAAG\n9u plastinaten (ON1bis) 
+ · 13u15 formatieve toets celbie · 15u30 psycho + Q&A · deadline verplee
+ gstage\n\nMethode: eerst de samenvatting leren\, dan de Anki van dat hoofd
+ stuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-09@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Biochem H3 af
+DESCRIPTION:STUDEREN\n- Biochem H3 af: aminozuren\, basen\, lipiden (3\,5u)
+ \n\nANKI NIEUW\nBiochem H3 rest · psycho 20\n\nVAST VANDAAG\n8u15 ana vra
+ gencollege + voorbeeldexamen (live gaan) · 10u45 biochem\n\nMethode: eers
+ t de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-10@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Celbie H3.7 + vragencollege ana
+DESCRIPTION:STUDEREN\n- Celbie H3.7 osmose en volume (2\,5u)\n- Notities vr
+ agencollege ana verwerken (1u)\n\nANKI NIEUW\nCelbie H3.7: 49 · psycho 20
+ \n\nVAST VANDAAG\n8u biochem · 10u vaardigheden\n\nMethode: eerst de same
+ nvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-11@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Psycho D1 L1
+DESCRIPTION:STUDEREN\n- Psycho D1 L1 wat is psychologie + tekst Therapeutic
+  Orientations (2\,5u)\n\nANKI NIEUW\npsycho 20\n\nVAST VANDAAG\n9u45 bioch
+ em · 11u30 celbie-WZ4\n\nMethode: eerst de samenvatting leren\, dan de An
+ ki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-12@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:Celbie H3.8
+DESCRIPTION:STUDEREN\n- Celbie H3.8 pH-homeostase (3u)\n\nANKI NIEUW\nCelbi
+ e H3.8: 87 · psycho 20\n\nVAST VANDAAG\nHalve dag (scouts?)\n\nMethode: e
+ erst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-13@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
-SUMMARY:W50 · Proefexamens + psycho deel I
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Celbie: H2 (u
- it W47)\, H5.1\, H5.2\, H5.3\, H5.4\n• Psycho: D1 L1\, D1 L2\, D1 L3\, D
- 1 L4\, D1 L5\n\nBIJHOUDEN\n• Nieuwe lessen: SV + Anki binnen 48u\n\nANKI
- \n• 1120 nieuwe kaarten (Ana 254 · Histo 113 · Celbie 329 · Biochem 2
- 54 · Psycho 170)\n\nAfvinken in je dashboard "Samenvattingen & Anki — B
- ach 1".
+SUMMARY:Biochem H5 + Psycho D1 L2
+DESCRIPTION:STUDEREN\n- E-learnings vaardigheden afwerken (1\,5u)\n- Bioche
+ m H5 bio-energetica (3u)\n- Psycho D1 L2 ontwikkeling (2\,5u)\n\nANKI NIEU
+ W\nBiochem H5: 141 · psycho 20\n\nVAST VANDAAG\nDeadline e-learnings vaar
+ digheden\n\nMethode: eerst de samenvatting leren\, dan de Anki van dat hoo
+ fdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2026-12-13@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20261213T210000
-DTEND;TZID=Europe/Brussels:20261213T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
-END:VEVENT
-BEGIN:VEVENT
-UID:week-2026-12-14@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+UID:dag-2026-12-14@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
 DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Celbie H4.1
+DESCRIPTION:STUDEREN\n- Celbie H4.1 spanningsgeschakelde kanalen + actiepot
+ entiaal (3u)\n\nANKI NIEUW\nCelbie H4.1: 78 · psycho 20\n\nVAST VANDAAG\n
+ 9u biochem · 10u45 celbie-herhalingsles (met vragenlijst) · 13u30 BLS-he
+ rkansing\n\nMethode: eerst de samenvatting leren\, dan de Anki van dat hoo
+ fdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-15@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Biochem H6
+DESCRIPTION:STUDEREN\n- Biochem H6 enzymen + kinetiek (4u)\n\nANKI NIEUW\nB
+ iochem H6: 133 · psycho 20\n\nVAST VANDAAG\n9u plastinaten (als 8/12 niet
+  lukte) · 13u15 celbie-herhalingsles TV (rekenvragen)\n\nMethode: eerst d
+ e samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-16@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+TRANSP:TRANSPARENT
+SUMMARY:Histo H1
+DESCRIPTION:STUDEREN\n- Histo H1 methoden\, fixatie\, IHC (4u)\n\nANKI NIEU
+ W\nHisto H1: 168 · psycho 20\n\nVAST VANDAAG\n8u15 ana M6 buikwand · 10u
+ 45 biochem-WZ6\n\nMethode: eerst de samenvatting leren\, dan de Anki van d
+ at hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-17@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Ana M1 + Psycho D1 L3
+DESCRIPTION:STUDEREN\n- Ana M1 algemene begrippen (3u)\n- Psycho D1 L3 emot
+ ies (1\,5u)\n\nANKI NIEUW\nAna M1: 633 (deels al geleerd\; schors huid/har
+ t/lymfe) · psycho 20\n\nVAST VANDAAG\n8u biochem (laatste les?)\n\nMethod
+ e: eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-18@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Celbie H4.2
+DESCRIPTION:STUDEREN\n- Deadline kwaliteitsbeleid afwerken (1u)\n- Celbie H
+ 4.2 voortgeleiding + modulatie (2\,5u)\n\nANKI NIEUW\nCelbie H4.2: 68 · p
+ sycho 20\n\nVAST VANDAAG\nDeadline kwaliteitsbeleid\n\nMethode: eerst de s
+ amenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-19@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Blok: Histo H3 + H4 + Ana M2H1
+DESCRIPTION:STUDEREN\n- Histo H3 celadhesie (2u)\n- Histo H4 epitheel (3u)\
+ n- Ana M2H1 osteologie wervelzuil deel 1 (3u)\n\nANKI NIEUW\nHisto H3 + H4
+ : 211\n\nONDERHOUD (45 min)\nHerhalingen celbie\, biochem en psycho + 20 n
+ ieuwe psycho-kaarten\n\nVAST VANDAAG\nStart blok\n\nMethode: eerst de same
+ nvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-20@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
-SUMMARY:W51 · Laatste lesweek
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Biochem: H9 (
- uit W46)\, H10 (uit W46)\, H18\, H19\, H20\n• Psycho: D2 L1\, D2 L2\, D2
-  L3\, D2 L4\n• Histo: H3 (uit W47)\n\nBIJHOUDEN\n• Tegen zo 20/12 ALLE
-  SV + decks klaar (ook biochem H25)\n\nANKI\n• 817 nieuwe kaarten (Ana 1
- 90 · Histo 82 · Celbie 239 · Biochem 184 · Psycho 122)\n\nAfvinken in 
- je dashboard "Samenvattingen & Anki — Bach 1".
+SUMMARY:Ana M2H1 + M2H2 + M2H4 + Histo H5
+DESCRIPTION:STUDEREN\n- Ana M2H1 af (2u)\n- Ana M2H2 spinopelvisch concept 
+ (1\,5u)\n- Ana M2H4 bewegingen (1u)\n- Histo H5 klier (2u)\n- Histobeelden
+  (30 min)\n\nANKI NIEUW\nM2H1 + benoemen: 423 (deels al geleerd) · M2H2: 
+ 51 · M2H4: 31 · Histo H5: 55\n\nONDERHOUD (45 min)\nHerhalingen celbie\,
+  biochem en psycho + 20 nieuwe psycho-kaarten\n\nMethode: eerst de samenva
+ tting leren\, dan de Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2026-12-20@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20261220T210000
-DTEND;TZID=Europe/Brussels:20261220T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
-END:VEVENT
-BEGIN:VEVENT
-UID:week-2026-12-21@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+UID:dag-2026-12-21@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
 DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Ana M2H3 + Histo H6
+DESCRIPTION:STUDEREN\n- Ana M2H3 syndesmologie: 6 ligamenten + cranioverteb
+ raal (5u)\n- Histo H6 bindweefsel deel 1 (3u)\n\nANKI NIEUW\nM2H3: 81 · H
+ isto H6: 95\n\nONDERHOUD (45 min)\nHerhalingen celbie\, biochem en psycho 
+ + 20 nieuwe psycho-kaarten\n\nMethode: eerst de samenvatting leren\, dan d
+ e Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-22@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Ana M2H5 + Histo H6 af
+DESCRIPTION:STUDEREN\n- Ana M2H5 myologie (6\,5u)\n- Histo H6 af (1\,5u)\n\
+ nANKI NIEUW\nM2H5: 152\n\nONDERHOUD (45 min)\nHerhalingen celbie\, biochem
+  en psycho + 20 nieuwe psycho-kaarten\n\nMethode: eerst de samenvatting le
+ ren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-23@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Ana M2H6 (zwaarste dag)
+DESCRIPTION:STUDEREN\n- Ana M2H6 zenuwstelsel: dermatomen + nummering (8u)\
+ n\nANKI NIEUW\nM2H6: 160\n\nONDERHOUD (45 min)\nHerhalingen celbie\, bioch
+ em en psycho + 20 nieuwe psycho-kaarten\n\nVAST VANDAAG\nZwaarste dag van 
+ de blok\n\nMethode: eerst de samenvatting leren\, dan de Anki van dat hoof
+ dstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-24@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:Ana M2H6 af + Histo H7 (halve dag)
+DESCRIPTION:STUDEREN\n- Ana M2H6 af (1u)\n- Histo H7 been (3u)\n\nANKI NIEU
+ W\nHisto H7: 114\n\nONDERHOUD (45 min)\nHerhalingen celbie\, biochem en ps
+ ycho + 20 nieuwe psycho-kaarten\n\nVAST VANDAAG\nKerstavond\n\nMethode: ee
+ rst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-26@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Ana M3H1 + M3H2
+DESCRIPTION:STUDEREN\n- Ana M3H1 bekken (2u)\n- Ana M3H2 bekkenbodem (6u)\n
+ \nANKI NIEUW\nM3H1: 95 · M3H2: 108\n\nONDERHOUD (45 min)\nHerhalingen cel
+ bie\, biochem en psycho + 20 nieuwe psycho-kaarten\n\nMethode: eerst de sa
+ menvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-27@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
-SUMMARY:W52 · Blok: anatomie
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Ana: M1\, M2 
- H1\, M2 H2\, M2 H3\, M2 H4\, M2 H5\, M2 H6\, M3 H1\, M3 H2\, M3 H3\n• Hi
- sto: Beeldherkenning H1–H9\n\nANKI\n• 748 nieuwe kaarten (Ana 175 · H
- isto 77 · Celbie 220 · Biochem 167 · Psycho 109)\n\nAfvinken in je dash
- board "Samenvattingen & Anki — Bach 1".
+SUMMARY:Ana M3H3 + Histo H8
+DESCRIPTION:STUDEREN\n- Ana M3H3 zenuwen bekken + Trendelenburg (5u)\n- His
+ to H8 spier (3u)\n\nANKI NIEUW\nM3H3: 90 · Histo H8: 93\n\nONDERHOUD (45 
+ min)\nHerhalingen celbie\, biochem en psycho + 20 nieuwe psycho-kaarten\n\
+ nMethode: eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als 
+ test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2026-12-27@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20261227T210000
-DTEND;TZID=Europe/Brussels:20261227T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
-END:VEVENT
-BEGIN:VEVENT
-UID:week-2026-12-28@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+UID:dag-2026-12-28@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
 DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+SUMMARY:Ana M4 + Histo H9
+DESCRIPTION:STUDEREN\n- Ana M4 biomechanica\, hefbomen (4u)\n- Histo H9 zen
+ uw (3\,5u)\n\nANKI NIEUW\nM4: 83 · Histo H9: 82\n\nONDERHOUD (45 min)\nHe
+ rhalingen celbie\, biochem en psycho + 20 nieuwe psycho-kaarten\n\nMethode
+ : eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-29@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Ana M5 + M6 deel 1
+DESCRIPTION:STUDEREN\n- Ana M5 thoraxwand + diafragma tekenen (5u)\n- Ana M
+ 6 buikwand deel 1 (3u)\n\nANKI NIEUW\nM5: 170\n\nONDERHOUD (45 min)\nHerha
+ lingen celbie\, biochem en psycho + 20 nieuwe psycho-kaarten\n\nMethode: e
+ erst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-30@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:Ana M6 af + M7
+DESCRIPTION:STUDEREN\n- Ana M6 af + lieskanaal tekenen (2u)\n- Ana M7 hoofd
+ -hals (6u)\n\nANKI NIEUW\nM6: ±175 · M7: 280 (herkennen\, niet typen)\n\
+ nONDERHOUD (45 min)\nHerhalingen celbie\, biochem en psycho + 20 nieuwe ps
+ ycho-kaarten\n\nMethode: eerst de samenvatting leren\, dan de Anki van dat
+  hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2026-12-31@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Ana FA (halve dag)
+DESCRIPTION:STUDEREN\n- Ana FA hals/nek + rug (4u)\n\nANKI NIEUW\nenkel her
+ halingen\n\nONDERHOUD (45 min)\nHerhalingen celbie\, biochem en psycho + 2
+ 0 nieuwe psycho-kaarten\n\nVAST VANDAAG\nOudejaar\n\nMethode: eerst de sam
+ envatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-02@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+TRANSP:TRANSPARENT
+SUMMARY:Proefexamen 1 ana/histo
+DESCRIPTION:STUDEREN\n- Proefexamen 1 platform (2\,5u) + nabespreken (1u)\n
+ - Histo-voorbeeldvragen deel 1 + 2 (1\,5u)\n- Examenkans-H-items (3u)\n\nA
+ NKI NIEUW\nenkel herhalingen\n\nONDERHOUD (45 min)\nHerhalingen celbie\, b
+ iochem en psycho + 20 nieuwe psycho-kaarten\n\nMethode: eerst de samenvatt
+ ing leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-03@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
-SUMMARY:W53 · Blok: celbie H6–H8 + ana afronden
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Ana: M4 biome
- chanica\, Functionele anatomie rug\, Functionele anatomie hals/nek\, Lesse
- n Vander Poorten (hoofd-hals?)\, Lessen Wolthuis (buik/thorax?)\, Les 16/1
- 2\, Oefenexamen ana + histo (studocu)\n• Celbie: H6\, H7\, H8\n• Histo
- : H4 (uit W47)\, H6 (uit W48)\, H7 (uit W48)\, H8 (uit W48)\, H9 (uit W48)
- \n\nANKI\n• 754 nieuwe kaarten (Ana 198 · Histo 88 · Celbie 211 · Bio
- chem 155 · Psycho 102)\n\nAfvinken in je dashboard "Samenvattingen & Anki
-  — Bach 1".
+SUMMARY:Herhaling M1\, M2\, histo H1–H4
+DESCRIPTION:STUDEREN\n- Herhaling via platformvragen + foutenlijst (8u)\n\n
+ ANKI NIEUW\nherhalingen\n\nONDERHOUD (45 min)\nHerhalingen celbie\, bioche
+ m en psycho + 20 nieuwe psycho-kaarten\n\nMethode: eerst de samenvatting l
+ eren\, dan de Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2027-01-03@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20270103T210000
-DTEND;TZID=Europe/Brussels:20270103T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
-END:VEVENT
-BEGIN:VEVENT
-UID:week-2027-01-04@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+UID:dag-2027-01-04@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
 DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Herhaling M3–M7 + histobeelden
+DESCRIPTION:STUDEREN\n- Herhaling M3–M7 + histobeelden W1/virtuele coupes
+  (8u)\n\nANKI NIEUW\nherhalingen\n\nONDERHOUD (45 min)\nHerhalingen celbie
+ \, biochem en psycho + 20 nieuwe psycho-kaarten\n\nMethode: eerst de samen
+ vatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-05@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Proefexamen 2 ana/histo
+DESCRIPTION:STUDEREN\n- Proefexamen 2 (2\,5u)\n- Foutenlijst (2u)\n- Zwakst
+ e hoofdstukken (3u)\n\nANKI NIEUW\nherhalingen\n\nONDERHOUD (45 min)\nHerh
+ alingen celbie\, biochem en psycho + 20 nieuwe psycho-kaarten\n\nMethode: 
+ eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-06@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:Laatste dag ana/histo
+DESCRIPTION:STUDEREN\n- Enkel examenkans-H-items + diafragma/lieskanaal tek
+ enen (4–5u)\n- Vroeg slapen\n\nANKI NIEUW\nherhalingen\n\nONDERHOUD (45 
+ min)\nHerhalingen celbie\, biochem en psycho + 20 nieuwe psycho-kaarten\n\
+ nMethode: eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als 
+ test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-07@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Na examen: Celbie H4.3
+DESCRIPTION:STUDEREN\n- Namiddag: Celbie H4.3 synaps + NMJ (2\,5u)\n\nANKI 
+ NIEUW\nCelbie H4.3: 89\n\nVAST VANDAAG\n8u30 examen ana/histo\n\nMethode: 
+ eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-08@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:Celbie H5
+DESCRIPTION:STUDEREN\n- Celbie H5.1–H5.4 signaaltransductie: GPCR\, Ca2+\
+ , RTK (7u)\n\nANKI NIEUW\nCelbie H5: 380 (200 vandaag\, rest morgenvroeg)\
+ n\nMethode: eerst de samenvatting leren\, dan de Anki van dat hoofdstuk al
+ s test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-09@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:Celbie H6
+DESCRIPTION:STUDEREN\n- Celbie H6.1–H6.4 endomembraan\, ER/Golgi\, vesike
+ ls (8u)\n\nANKI NIEUW\nCelbie H6: 387 (verdelen)\n\nMethode: eerst de same
+ nvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-10@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 TRANSP:TRANSPARENT
-SUMMARY:W1 · Examen ana/histo\, dan celbie
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Ana: ma–di:
-  volledige herhaling ana + histo\, zwakke punten\n• Celbie: vr–zo: her
- haling H1–H8\, Proefexamen 1 en 2 opnieuw maken\, H3.1 (uit W48)\, H3.2 
- (uit W48)\, H3.3 (uit W48)\, H3.4 (uit W48)\n\nANKI\n• 690 nieuwe kaarte
- n (Celbie 270 · Biochem 256 · Psycho 164)\n\nAfvinken in je dashboard "S
- amenvattingen & Anki — Bach 1".
+SUMMARY:Celbie H7 + H8 + herhaling H3
+DESCRIPTION:STUDEREN\n- Celbie H7 cytoskelet (2u)\n- Celbie H8.1 + H8.2 mot
+ oreiwitten (3\,5u)\n- Herhaling H3 rekenen (2\,5u)\n\nANKI NIEUW\nH7: 110 
+ · H8.1: 104 · H8.2\n\nMethode: eerst de samenvatting leren\, dan de Anki
+  van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2027-01-10@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20270110T210000
-DTEND;TZID=Europe/Brussels:20270110T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
-END:VEVENT
-BEGIN:VEVENT
-UID:week-2027-01-11@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+UID:dag-2027-01-11@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
 DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Celbie: herhaling + proefexamens
+DESCRIPTION:STUDEREN\n- Herhaling H1–H4 snel (2u)\n- Proefexamen 1 + form
+ atieve toets opnieuw (2u)\n- WZ1–4 opnieuw (3u)\n- Rekenblok zonder reke
+ nmachine (1u)\n\nANKI NIEUW\nherhalingen\n\nMethode: eerst de samenvatting
+  leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-12@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+SUMMARY:Na examen: herhaling biochem H1–H3
+DESCRIPTION:STUDEREN\n- Namiddag: herhaling biochem H1–H3 (3u)\n\nANKI NI
+ EUW\nherhalingen\n\nVAST VANDAAG\n8u30 examen celbie\n\nMethode: eerst de 
+ samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-13@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Biochem H9 + WZ1–3
+DESCRIPTION:STUDEREN\n- Biochem H9 glycolyse/gluconeogenese (4\,5u)\n- WZ1
+ –3 opnieuw op kladpapier (3u)\n\nANKI NIEUW\nH9: 147\n\nMethode: eerst d
+ e samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-14@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:Biochem H10
+DESCRIPTION:STUDEREN\n- Biochem H10 aerobe ademhaling + ATP-rekenen (7u)\n\
+ nANKI NIEUW\nH10: 194\n\nMethode: eerst de samenvatting leren\, dan de Ank
+ i van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-15@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:Biochem H16 + herhaling H5–H6
+DESCRIPTION:STUDEREN\n- Biochem H16 DNA en chromosomen (5u)\n- Herhaling H5
+ –H6 (3u)\n\nANKI NIEUW\nH16: 168\n\nMethode: eerst de samenvatting leren
+ \, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-16@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:Biochem H17 + WZ4
+DESCRIPTION:STUDEREN\n- Biochem H17 replicatie + herstel (5\,5u)\n- WZ4 (1u
+ )\n\nANKI NIEUW\nH17: 170\n\nMethode: eerst de samenvatting leren\, dan de
+  Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-17@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
-SUMMARY:W2 · Examen celbie\, dan biochem
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Celbie: ma: r
- ekenvragen + formularium\n• Biochem: H24\, H25\, Herhaling H1–H20\n\nA
- NKI\n• 431 nieuwe kaarten (Biochem 204 · Psycho 227)\n\nAfvinken in je 
- dashboard "Samenvattingen & Anki — Bach 1".
+SUMMARY:Biochem H18 + H19
+DESCRIPTION:STUDEREN\n- Biochem H18 transcriptie (4\,5u)\n- Biochem H19 tra
+ nslatie (4\,5u)\n\nANKI NIEUW\nH18: 185 · H19: 197 (verdelen)\n\nMethode:
+  eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2027-01-17@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20270117T210000
-DTEND;TZID=Europe/Brussels:20270117T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
-END:VEVENT
-BEGIN:VEVENT
-UID:week-2027-01-18@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+UID:dag-2027-01-18@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
 DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+TRANSP:TRANSPARENT
+SUMMARY:Biochem H20
+DESCRIPTION:STUDEREN\n- Biochem H20 regulatie: operons + 5 niveaus (7u)\n\n
+ ANKI NIEUW\nH20: 218\n\nMethode: eerst de samenvatting leren\, dan de Anki
+  van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-19@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+SUMMARY:Biochem H24 + H25 (zwaarste dag)
+DESCRIPTION:STUDEREN\n- Biochem H24 celcyclus (5u)\n- Biochem H25 meiose (4
+ u)\n\nANKI NIEUW\nH24 + H25: ±300\n\nMethode: eerst de samenvatting leren
+ \, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-20@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:Biochem: proefexamen + MC-vragen
+DESCRIPTION:STUDEREN\n- Proefexamen 26-27 opnieuw (1\,5u)\n- WZ5–6 (2u)\n
+ - 50 gemengde MC-vragen (2\,5u)\n- Foutenlog (2u)\n- Geen nieuwe stof\n\nA
+ NKI NIEUW\nherhalingen\n\nMethode: eerst de samenvatting leren\, dan de An
+ ki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-21@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+TRANSP:TRANSPARENT
+SUMMARY:Na examen: herhaling psycho D1 L1–L3
+DESCRIPTION:STUDEREN\n- Namiddag: herhaling psycho D1 L1–L3 (2u)\n\nANKI 
+ NIEUW\nherhalingen\n\nVAST VANDAAG\n8u30 examen biochem\n\nMethode: eerst 
+ de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-22@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:Psycho D1 L4–L5 + D2 L1
+DESCRIPTION:STUDEREN\n- Psycho D1 L4 geheugen (2\,5u)\n- D1 L5 leren\, KC/O
+ C (3u)\n- D2 L1 preventie (3\,5u)\n\nANKI NIEUW\nherhalingen psycho\n\nMet
+ hode: eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als test
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-23@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:Psycho D2 L2–L4
+DESCRIPTION:STUDEREN\n- D2 L2 roken (2u)\n- D2 L3 stress (3\,5u)\n- D2 L4 s
+ ymptoomperceptie (2\,5u)\n- Casussen (1u)\n\nANKI NIEUW\nherhalingen\n\nMe
+ thode: eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als tes
+ t.
+END:VEVENT
+BEGIN:VEVENT
+UID:dag-2027-01-24@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
+DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
-SUMMARY:W3 · Examen biochem\, dan psycho
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Biochem: Oefe
- nvragen + werkzittingen + proefexamen\n• Psycho: D3 L1\, D3 L2\, D3 L3\,
-  D3 L4\, D3 L5\, Herhaling deel I + II\n\nAfvinken in je dashboard "Samenv
- attingen & Anki — Bach 1".
+SUMMARY:Psycho D3 L1–L4
+DESCRIPTION:STUDEREN\n- D3 L1 inleiding (1u)\n- D3 L2 therapietrouw (1\,5u)
+ \n- D3 L3 kracht van de psyche (3\,5u)\n- D3 L4 communicatie (3u)\n\nANKI 
+ NIEUW\nherhalingen\n\nMethode: eerst de samenvatting leren\, dan de Anki v
+ an dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
-UID:review-2027-01-24@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
-DTSTART;TZID=Europe/Brussels:20270124T210000
-DTEND;TZID=Europe/Brussels:20270124T213000
-SUMMARY:Weekreview: verwerkte hoofdstukken afvinken
-DESCRIPTION:Vink in je dashboard af wat je deze week verwerkt hebt. Om 22u1
- 3 herplant Claude automatisch wat bleef liggen.
-END:VEVENT
-BEGIN:VEVENT
-UID:week-2027-01-25@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+UID:dag-2027-01-25@studieplanning-ilyas
+DTSTAMP:20261201T121856Z
 DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270126
 TRANSP:TRANSPARENT
-SUMMARY:W4 · Laatste examen
-DESCRIPTION:VERWERKEN (samenvatting + vragen van Claude)\n• Psycho: ma: o
- efenvragen (studocu) + herhaling\n\nAfvinken in je dashboard "Samenvatting
- en & Anki — Bach 1".
+SUMMARY:Psycho D3 L5 + proefexamen
+DESCRIPTION:STUDEREN\n- D3 L5 biases (2u)\n- Proefexamen 30 vragen (1u) + n
+ abespreken (1u)\n- Zwakke plekken (3u)\n\nANKI NIEUW\nherhalingen\n\nMetho
+ de: eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-24-1800@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+DTSTAMP:20261201T121856Z
 DTSTART;TZID=Europe/Brussels:20261124T180000
 DTEND;TZID=Europe/Brussels:20261124T200000
-SUMMARY:📚 Rechtenbib – Zaal 1A seat 25
+SUMMARY:Rechtenbib – Zaal 1A seat 25
 DESCRIPTION:KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 wee
  k ban).\nTiensestraat 41\, 3000 Leuven
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-25-1200@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+DTSTAMP:20261201T121856Z
 DTSTART;TZID=Europe/Brussels:20261125T120000
 DTEND;TZID=Europe/Brussels:20261125T140000
-SUMMARY:📚 Désiré Collen – Leeszaal seat 231
+SUMMARY:Désiré Collen – Leeszaal seat 231
 DESCRIPTION:KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 wee
  k ban).\nHerestraat 49\, 3000 Leuven
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-26-1800@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+DTSTAMP:20261201T121856Z
 DTSTART;TZID=Europe/Brussels:20261126T180000
 DTEND;TZID=Europe/Brussels:20261126T220000
-SUMMARY:📚 Rechtenbib – Zaal 1B seat 41
+SUMMARY:Rechtenbib – Zaal 1B seat 41
 DESCRIPTION:KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 wee
  k ban).\nTiensestraat 41\, 3000 Leuven
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-30-1300@studieplanning-ilyas
-DTSTAMP:20261129T211511Z
+DTSTAMP:20261201T121856Z
 DTSTART;TZID=Europe/Brussels:20261130T130000
 DTEND;TZID=Europe/Brussels:20261130T210000
-SUMMARY:📚 Désiré Collen – Leeszaal seat 228
+SUMMARY:Désiré Collen – Leeszaal seat 228
 DESCRIPTION:KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 wee
  k ban).\nHerestraat 49\, 3000 Leuven
 END:VEVENT
