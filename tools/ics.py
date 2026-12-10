@@ -15,7 +15,7 @@ for r in rows:
     d=dt.date.fromisoformat(r['datum'])
     parts=['STUDEREN\n'+'\n'.join('- '+t for t in r['taken'].split('|'))]
     parts.append('ANKI NIEUW\n'+r['anki'])
-    if BLOK[0]<=d<=BLOK[1]: parts.append('ONDERHOUD (45 min)\nAnki-herhalingen celbie en biochem + 5 oude examenvragen van een celbie- of biochemhoofdstuk dat je al gezien hebt (niet herlezen, ophalen)')
+    if r.get('onderhoud'): parts.append('ONDERHOUD\n'+r['onderhoud'])
     if r['vast']: parts.append('VAST VANDAAG\n'+r['vast'])
     parts.append('Start: 10 min uit het hoofd opschrijven wat je gisteren leerde, dan pas je Anki-herhalingen (nooit overslaan).\nMethode: eerst de samenvatting leren, dan de Anki van dat hoofdstuk als test.')
     add(f'dag-{d}',r['titel'],'\n\n'.join(parts),d,d+dt.timedelta(1))
