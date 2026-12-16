@@ -25,7 +25,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dag-2026-12-01@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 TRANSP:TRANSPARENT
@@ -38,7 +38,7 @@ DESCRIPTION:STUDEREN\n- Celbie H1 de cel (1\,5u)\n- Celbie H2 biomembranen
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-02@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 TRANSP:TRANSPARENT
@@ -52,7 +52,7 @@ DESCRIPTION:STUDEREN\n- Celbie H2 af (1\,5u)\n- Celbie H3.1 diffusie + Fick
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-03@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 TRANSP:TRANSPARENT
@@ -68,7 +68,7 @@ DESCRIPTION:STUDEREN\n- Biochem H1 (1\,5u)\n- Biochem H2 (2u)\n- Psycho (±
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-04@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -84,7 +84,7 @@ DESCRIPTION:STUDEREN\n- Celbie H3.2 gefaciliteerde diffusie (1\,5u)\n- Celb
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-05@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -98,7 +98,7 @@ DESCRIPTION:STUDEREN\n- Geen studie\n- Psycho (±40 min): eerst lezen in SV
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-06@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -114,7 +114,7 @@ DESCRIPTION:STUDEREN\n- Celbie H3.4 secundair actief transport (2u)\n- Celb
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-07@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
@@ -131,7 +131,7 @@ DESCRIPTION:STUDEREN\n- Celbie H3.6 selectiviteit en schakeling (1\,5u)\n-
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-08@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 TRANSP:TRANSPARENT
@@ -148,7 +148,7 @@ DESCRIPTION:STUDEREN\n- Toets zonder voorbereiding doen en screenshots van
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-09@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 TRANSP:TRANSPARENT
@@ -165,7 +165,7 @@ DESCRIPTION:STUDEREN\n- Biochem H3 af: aminozuren\, basen\, lipiden (3\,5u)
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-10@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
@@ -180,7 +180,7 @@ DESCRIPTION:STUDEREN\n- Celbie H3.8 pH-homeostase (3u)\n- Notities vragenco
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-11@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -195,7 +195,7 @@ DESCRIPTION:STUDEREN\n- Inhalen wat deze week bleef liggen (2\,5u)\n- Psych
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-12@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -211,7 +211,7 @@ DESCRIPTION:STUDEREN\n- Celbie H4.1 spanningsgeschakelde kanalen + actiepot
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-13@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -227,7 +227,7 @@ DESCRIPTION:STUDEREN\n- E-learnings vaardigheden afwerken (1\,5u)\n- Bioche
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-14@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 TRANSP:TRANSPARENT
@@ -242,7 +242,7 @@ DESCRIPTION:STUDEREN\n- Celbie H5.1 GPCR (3u)\n- Psycho (±40 min): eerst l
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-15@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
@@ -258,7 +258,7 @@ DESCRIPTION:STUDEREN\n- Biochem H6 enzymen + kinetiek (4u)\n- Psycho (±40
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-16@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -274,74 +274,77 @@ DESCRIPTION:STUDEREN\n- Histo H1 methoden\, fixatie\, IHC (4u)\n- Celbie H5
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-17@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
-SUMMARY:Celbie H5.3
-DESCRIPTION:STUDEREN\n- Celbie H5.3 (3u)\n- Psycho (±40 min): eerst lezen 
- in SV D1 L2: B2 Piaget (rest)\, C Adolescentie (begin)\, dan 20 kaarten (D
- 1 L2 kaart 93–112)\n\nANKI NIEUW\nCelbie H5.3: ±95 · psycho: zie taak\
- n\nVAST VANDAAG\n8u biochem (laatste les?)\n\nStart: 10 min uit het hoofd 
- opschrijven wat je gisteren leerde\, dan pas je Anki-herhalingen (nooit ov
- erslaan).\nMethode: eerst de samenvatting leren\, dan de Anki van dat hoof
- dstuk als test.
+SUMMARY:Celbie H5.3 + H5.4 + herhaling H5
+DESCRIPTION:STUDEREN\n- Celbie H5.3 (3u)\n- Celbie H5.4 RTK (3\,5u)\n- Herh
+ aling H5 via oude examenvragen\, uit je hoofd\, dan pas checken (1u)\n- Ps
+ ycho (±40 min): eerst lezen in SV D1 L2: B2 Piaget (rest)\, C Adolescenti
+ e (begin)\, dan 20 kaarten (D1 L2 kaart 93–112)\n\nANKI NIEUW\nCelbie H5
+ .3 + H5.4: ±190 · psycho: zie taak\n\nVAST VANDAAG\nGeen les: volle stud
+ iedag\n\nStart: 10 min uit het hoofd opschrijven wat je gisteren leerde\, 
+ dan pas je Anki-herhalingen (nooit overslaan).\nMethode: eerst de samenvat
+ ting leren\, dan de Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-18@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
-SUMMARY:Celbie H5.4 + kwaliteitsbeleid
+SUMMARY:Kwaliteitsbeleid + Celbie H6.1 + Histo H3
 DESCRIPTION:STUDEREN\n- Deadline kwaliteitsbeleid afwerken (1u)\n- Celbie H
- 5.4 RTK (3\,5u)\n- Psycho (±40 min): eerst lezen in SV D1 L2: C Adolescen
- tie (rest)\, D Volwassenheid\, E Oudere leeftijd (begin)\, dan 20 kaarten 
- (D1 L2 kaart 113–132)\n\nANKI NIEUW\nCelbie H5.4: ±95 · psycho: zie ta
- ak\n\nVAST VANDAAG\nDeadline kwaliteitsbeleid\n\nStart: 10 min uit het hoo
- fd opschrijven wat je gisteren leerde\, dan pas je Anki-herhalingen (nooit
-  overslaan).\nMethode: eerst de samenvatting leren\, dan de Anki van dat h
- oofdstuk als test.
+ 6.1 endomembraan (3\,5u)\n- Histo H3 celadhesie (2u)\n- Psycho (±40 min):
+  eerst lezen in SV D1 L2: C Adolescentie (rest)\, D Volwassenheid\, E Oude
+ re leeftijd (begin)\, dan 20 kaarten (D1 L2 kaart 113–132)\n\nANKI NIEUW
+ \nCelbie H6.1: ±100 · Histo H3: ±90 · psycho: zie taak\n\nVAST VANDAAG
+ \nGeen les · deadline kwaliteitsbeleid · avond naar Olmen\n\nStart: 10 m
+ in uit het hoofd opschrijven wat je gisteren leerde\, dan pas je Anki-herh
+ alingen (nooit overslaan).\nMethode: eerst de samenvatting leren\, dan de 
+ Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-19@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
-SUMMARY:Blok: Histo H3 + H4 + Ana M2H1
-DESCRIPTION:STUDEREN\n- Histo H3 celadhesie (2u)\n- Histo H4 epitheel (3u)\
- n- Ana M2H1 osteologie wervelzuil deel 1 (3u)\n- Psycho (±40 min): eerst 
- lezen in SV D1 L2: E Oudere leeftijd (rest)\, dan 20 kaarten (D1 L2 kaart 
- 133–152)\n\nANKI NIEUW\nHisto H3 + H4: 211 · psycho: zie taak\n\nONDERH
- OUD\n45 min: oude examenvragen celbie H1–H2 uit je hoofd beantwoorden\, 
- dan pas checken (niet herlezen) + Anki-herhalingen celbie/biochem\n\nVAST 
- VANDAAG\nStart blok\n\nStart: 10 min uit het hoofd opschrijven wat je gist
- eren leerde\, dan pas je Anki-herhalingen (nooit overslaan).\nMethode: eer
- st de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+SUMMARY:Blok: Histo H4 + Ana M2H1 deel 1
+DESCRIPTION:STUDEREN\n- Histo H4 epitheel (3u)\n- Ana M2H1 osteologie werve
+ lzuil deel 1 (1\,5u)\n- Psycho (±40 min): eerst lezen in SV D1 L2: E Oude
+ re leeftijd (rest)\, dan 20 kaarten (D1 L2 kaart 133–152)\n\nANKI NIEUW\
+ nHisto H4: ±120 · psycho: zie taak\n\nONDERHOUD\n45 min: oude examenvrag
+ en celbie H1–H2 uit je hoofd beantwoorden\, dan pas checken (niet herlez
+ en) + Anki-herhalingen celbie/biochem\n\nVAST VANDAAG\nStart blok · stude
+ ren 10u–16u\, avond scouts\n\nStart: 10 min uit het hoofd opschrijven wa
+ t je gisteren leerde\, dan pas je Anki-herhalingen (nooit overslaan).\nMet
+ hode: eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als test
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-20@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Ana M2H1 + M2H2 + M2H4 + Histo H5
-DESCRIPTION:STUDEREN\n- Ana M2H1 af (2u)\n- Ana M2H2 spinopelvisch concept 
- (1\,5u)\n- Ana M2H4 bewegingen (1u)\n- Histo H5 klier (2u)\n- Histobeelden
-  (30 min)\n- Psycho (±40 min): eerst de casuskaarten van D1 L2\, dan leze
- n in SV D1 L3: A Historiek en definitie\, B Theorieën (begin)\, dan 20 ka
- arten (D1 L2 kaart 153–157 + D1 L3 kaart 1–15)\n\nANKI NIEUW\nM2H1 + b
- enoemen: 423 (deels al geleerd) · M2H2: 51 · M2H4: 31 · Histo H5: 55 ·
-  psycho: zie taak\n\nONDERHOUD\n45 min: oude examenvragen celbie H3.1–H3
- .4 uit je hoofd beantwoorden\, dan pas checken (niet herlezen) + Anki-herh
- alingen celbie/biochem\n\nStart: 10 min uit het hoofd opschrijven wat je g
- isteren leerde\, dan pas je Anki-herhalingen (nooit overslaan).\nMethode: 
- eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+DESCRIPTION:STUDEREN\n- Ana M2H1 af (2\,5u)\n- Ana M2H2 spinopelvisch conce
+ pt (1\,5u)\n- Ana M2H4 bewegingen (1u)\n- Histo H5 klier (2u)\n- Histobeel
+ den (30 min)\n- Psycho (±40 min): eerst de casuskaarten van D1 L2\, dan l
+ ezen in SV D1 L3: A Historiek en definitie\, B Theorieën (begin)\, dan 20
+  kaarten (D1 L2 kaart 153–157 + D1 L3 kaart 1–15)\n\nANKI NIEUW\nM2H1 
+ + benoemen: 423 (deels al geleerd) · M2H2: 51 · M2H4: 31 · Histo H5: 55
+  · psycho: zie taak\n\nONDERHOUD\n45 min: oude examenvragen celbie H3.1
+ –H3.4 uit je hoofd beantwoorden\, dan pas checken (niet herlezen) + Anki
+ -herhalingen celbie/biochem\n\nStart: 10 min uit het hoofd opschrijven wat
+  je gisteren leerde\, dan pas je Anki-herhalingen (nooit overslaan).\nMeth
+ ode: eerst de samenvatting leren\, dan de Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-21@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -358,7 +361,7 @@ DESCRIPTION:STUDEREN\n- Ana M2H3 syndesmologie: 6 ligamenten + cranioverteb
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-22@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 TRANSP:TRANSPARENT
@@ -375,7 +378,7 @@ DESCRIPTION:STUDEREN\n- Ana M2H5 myologie (6u)\n- Ana M3H1 bekken (1\,5u)\n
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-23@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
@@ -392,7 +395,7 @@ DESCRIPTION:STUDEREN\n- Ana M2H6 zenuwstelsel: dermatomen + nummering (8u)\
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-24@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
@@ -409,25 +412,25 @@ DESCRIPTION:STUDEREN\n- Ana M2H6 af (1u)\n- Histo H7 been deel 1 (3u)\n- Ps
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-26@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
-SUMMARY:Celbie H6.1 + H6.2
-DESCRIPTION:STUDEREN\n- Celbie H6.1 endomembraan (3\,5u)\n- Celbie H6.2 (3\
- ,5u)\n- Geen ana vandaag: celbie vroeg zodat januari haalbaar blijft\n- Ps
- ycho (±40 min): eerst lezen in SV D1 L4: B Atkinson & Shiffrin (rest)\, C
-  Werkgeheugen (begin)\, dan 20 kaarten (D1 L4 kaart 23–42)\n\nANKI NIEUW
- \nCelbie H6.1 + H6.2: ±200 · psycho: zie taak\n\nONDERHOUD\n45 min: oude
-  examenvragen celbie H3.1–H3.4 uit je hoofd beantwoorden\, dan pas check
- en (niet herlezen) + Anki-herhalingen celbie/biochem\n\nStart: 10 min uit 
- het hoofd opschrijven wat je gisteren leerde\, dan pas je Anki-herhalingen
-  (nooit overslaan).\nMethode: eerst de samenvatting leren\, dan de Anki va
- n dat hoofdstuk als test.
+SUMMARY:Celbie H6.2 + H6.3
+DESCRIPTION:STUDEREN\n- Celbie H6.2 (3\,5u)\n- Celbie H6.3 (3\,5u)\n- Geen 
+ ana vandaag: celbie vroeg zodat januari haalbaar blijft\n- Psycho (±40 mi
+ n): eerst lezen in SV D1 L4: B Atkinson & Shiffrin (rest)\, C Werkgeheugen
+  (begin)\, dan 20 kaarten (D1 L4 kaart 23–42)\n\nANKI NIEUW\nCelbie H6.2
+  + H6.3: ±200 · psycho: zie taak\n\nONDERHOUD\n45 min: oude examenvragen
+  celbie H3.1–H3.4 uit je hoofd beantwoorden\, dan pas checken (niet herl
+ ezen) + Anki-herhalingen celbie/biochem\n\nStart: 10 min uit het hoofd ops
+ chrijven wat je gisteren leerde\, dan pas je Anki-herhalingen (nooit overs
+ laan).\nMethode: eerst de samenvatting leren\, dan de Anki van dat hoofdst
+ uk als test.
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-27@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -445,7 +448,7 @@ DESCRIPTION:STUDEREN\n- Ana M3H2 bekkenbodem (3\,5u)\n- Ana M3H3 zenuwen be
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-28@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 TRANSP:TRANSPARENT
@@ -462,7 +465,7 @@ DESCRIPTION:STUDEREN\n- Histo H8 spier (4u)\n- Ana M4 biomechanica\, hefbom
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-29@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 TRANSP:TRANSPARENT
@@ -479,7 +482,7 @@ DESCRIPTION:STUDEREN\n- Histo H9 zenuw\, grootste histo-hoofdstuk (5u)\n- A
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-30@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
@@ -497,7 +500,7 @@ DESCRIPTION:STUDEREN\n- Ana M6 buikwand + lieskanaal tekenen (3\,5u)\n- Ana
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2026-12-31@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
@@ -514,7 +517,7 @@ DESCRIPTION:STUDEREN\n- Ana M7 af (2u)\n- Ana FA hals/nek + rug (2\,5u)\n-
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-02@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
@@ -532,7 +535,7 @@ DESCRIPTION:STUDEREN\n- Proefexamen 1 platform (2\,5u) + nabespreken (1u)\n
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-03@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
@@ -548,7 +551,7 @@ DESCRIPTION:STUDEREN\n- Herhaling via platformvragen + foutenlijst (8u)\n-
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-04@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 TRANSP:TRANSPARENT
@@ -565,7 +568,7 @@ DESCRIPTION:STUDEREN\n- Herhaling M3–M7 + histobeelden W1/virtuele coupes
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-05@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
@@ -582,7 +585,7 @@ DESCRIPTION:STUDEREN\n- Proefexamen 2 (2\,5u)\n- Foutenlijst (2u)\n- Zwakst
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-06@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
@@ -599,52 +602,53 @@ DESCRIPTION:STUDEREN\n- Enkel examenkans-H-items + diafragma/lieskanaal tek
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-07@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
-SUMMARY:Na examen: Celbie H6.3
-DESCRIPTION:STUDEREN\n- Namiddag: Celbie H6.3 (3u)\n- Psycho (±40 min): ee
- rst lezen in SV D2 L1: A Determinanten van gezondheid (rest)\, B Gezondhei
- dspromotie en preventie (begin)\, dan 20 kaarten (D2 L1 kaart 23–42)\n\n
- ANKI NIEUW\nCelbie H6.3: ±100 · psycho: zie taak\n\nVAST VANDAAG\n8u30 e
- xamen ana/histo\n\nStart: 10 min uit het hoofd opschrijven wat je gisteren
-  leerde\, dan pas je Anki-herhalingen (nooit overslaan).\nMethode: eerst d
- e samenvatting leren\, dan de Anki van dat hoofdstuk als test.
+SUMMARY:Na examen: rust + celbie H6 licht
+DESCRIPTION:STUDEREN\n- Namiddag eerst rust\, dan oude examenvragen celbie 
+ H6.1–H6.3 (2u)\n- Psycho (±40 min): eerst lezen in SV D2 L1: A Determin
+ anten van gezondheid (rest)\, B Gezondheidspromotie en preventie (begin)\,
+  dan 20 kaarten (D2 L1 kaart 23–42)\n\nANKI NIEUW\nherhalingen · psycho
+ : zie taak\n\nVAST VANDAAG\n8u30 examen ana/histo\n\nStart: 10 min uit het
+  hoofd opschrijven wat je gisteren leerde\, dan pas je Anki-herhalingen (n
+ ooit overslaan).\nMethode: eerst de samenvatting leren\, dan de Anki van d
+ at hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-08@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 TRANSP:TRANSPARENT
 SUMMARY:Celbie H6.4 + H7
 DESCRIPTION:STUDEREN\n- Celbie H6.4 (3u)\n- Celbie H7 cytoskelet (3\,5u)\n-
-  Herhaling H3 rekenen (1\,5u)\n- Psycho (±40 min): eerst lezen in SV D2 L
- 1: B Gezondheidspromotie en preventie (vervolg)\, dan 20 kaarten (D2 L1 ka
- art 43–62)\n\nANKI NIEUW\nH6.4: ±90 · H7: 110 · psycho: zie taak\n\nS
- tart: 10 min uit het hoofd opschrijven wat je gisteren leerde\, dan pas je
-  Anki-herhalingen (nooit overslaan).\nMethode: eerst de samenvatting leren
- \, dan de Anki van dat hoofdstuk als test.
+  Oude examenvragen H6 (1u)\n- Psycho (±40 min): eerst lezen in SV D2 L1: 
+ B Gezondheidspromotie en preventie (vervolg)\, dan 20 kaarten (D2 L1 kaart
+  43–62)\n\nANKI NIEUW\nH6.4: ±90 · H7: 110 · psycho: zie taak\n\nStar
+ t: 10 min uit het hoofd opschrijven wat je gisteren leerde\, dan pas je An
+ ki-herhalingen (nooit overslaan).\nMethode: eerst de samenvatting leren\, 
+ dan de Anki van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-09@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:Celbie H8 + herhaling H5
+SUMMARY:Celbie H8 + rekenen
 DESCRIPTION:STUDEREN\n- Celbie H8.1 + H8.2 motoreiwitten (6u)\n- Herhaling 
- H5 via oude examenvragen (2u)\n- Psycho (±40 min): eerst lezen in SV D2 L
- 1: B Gezondheidspromotie en preventie (vervolg)\, dan 20 kaarten (D2 L1 ka
- art 63–82)\n\nANKI NIEUW\nH8.1: 104 · H8.2 · psycho: zie taak\n\nStart
- : 10 min uit het hoofd opschrijven wat je gisteren leerde\, dan pas je Ank
- i-herhalingen (nooit overslaan).\nMethode: eerst de samenvatting leren\, d
- an de Anki van dat hoofdstuk als test.
+ H3 rekenen (1\,5u)\n- Psycho (±40 min): eerst lezen in SV D2 L1: B Gezond
+ heidspromotie en preventie (vervolg)\, dan 20 kaarten (D2 L1 kaart 63–82
+ )\n\nANKI NIEUW\nH8.1: 104 · H8.2 · psycho: zie taak\n\nStart: 10 min ui
+ t het hoofd opschrijven wat je gisteren leerde\, dan pas je Anki-herhaling
+ en (nooit overslaan).\nMethode: eerst de samenvatting leren\, dan de Anki 
+ van dat hoofdstuk als test.
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-10@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 TRANSP:TRANSPARENT
@@ -660,7 +664,7 @@ DESCRIPTION:STUDEREN\n- Herhaling H1–H4 via oude examenvragen (4u)\n- Her
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-11@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -676,7 +680,7 @@ DESCRIPTION:STUDEREN\n- Oude examen 2025-26 onder examenomstandigheden (2\,
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-12@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 TRANSP:TRANSPARENT
@@ -691,7 +695,7 @@ DESCRIPTION:STUDEREN\n- Namiddag: Biochem H9 glycolyse deel 1 (3u)\n- Psych
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-13@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 TRANSP:TRANSPARENT
@@ -706,7 +710,7 @@ DESCRIPTION:STUDEREN\n- Biochem H9 af + gluconeogenese (2u)\n- Biochem H10
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-14@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 TRANSP:TRANSPARENT
@@ -721,7 +725,7 @@ DESCRIPTION:STUDEREN\n- Biochem H16 DNA en chromosomen (6u)\n- WZ1–3 opni
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-15@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -737,7 +741,7 @@ DESCRIPTION:STUDEREN\n- Biochem H17 replicatie + herstel (6u)\n- Herhaling
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-16@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
@@ -751,7 +755,7 @@ DESCRIPTION:STUDEREN\n- Biochem H18 transcriptie (5u)\n- Biochem H19 transl
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-17@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -766,7 +770,7 @@ DESCRIPTION:STUDEREN\n- Biochem H19 af (3u)\n- Biochem H20 regulatie deel 1
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-18@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -781,7 +785,7 @@ DESCRIPTION:STUDEREN\n- Biochem H20 af: 5 niveaus (2u)\n- Biochem H24 celcy
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-19@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 TRANSP:TRANSPARENT
@@ -795,7 +799,7 @@ DESCRIPTION:STUDEREN\n- Biochem H25 meiose (4u)\n- Oude examens 2023-24 en
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-20@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 TRANSP:TRANSPARENT
@@ -811,7 +815,7 @@ DESCRIPTION:STUDEREN\n- Oude examen 2025-26 onder examenomstandigheden (2u)
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-21@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 TRANSP:TRANSPARENT
@@ -825,7 +829,7 @@ DESCRIPTION:STUDEREN\n- Namiddag: psycho-casussen deel I (1\,5u)\n- Psycho
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-22@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -841,7 +845,7 @@ DESCRIPTION:STUDEREN\n- Herhaling D1 L1–L5 via je samenvattingen (5u)\n-
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-23@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
@@ -859,7 +863,7 @@ DESCRIPTION:STUDEREN\n- Herhaling D2 L1–L4 via je samenvattingen (5u)\n-
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-24@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
@@ -876,7 +880,7 @@ DESCRIPTION:STUDEREN\n- D3 L1–L3: rest van de SV na kaart 74 (2u)\n- D3 L
 END:VEVENT
 BEGIN:VEVENT
 UID:dag-2027-01-25@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 TRANSP:TRANSPARENT
@@ -889,7 +893,7 @@ DESCRIPTION:STUDEREN\n- Proefexamen 30 vragen (1u) + nabespreken (1u)\n- Vo
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-24-1800@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;TZID=Europe/Brussels:20261124T180000
 DTEND;TZID=Europe/Brussels:20261124T200000
 SUMMARY:Rechtenbib – Zaal 1A seat 25
@@ -898,7 +902,7 @@ DESCRIPTION:KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 wee
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-25-1200@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;TZID=Europe/Brussels:20261125T120000
 DTEND;TZID=Europe/Brussels:20261125T140000
 SUMMARY:Désiré Collen – Leeszaal seat 231
@@ -907,7 +911,7 @@ DESCRIPTION:KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 wee
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-26-1800@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;TZID=Europe/Brussels:20261126T180000
 DTEND;TZID=Europe/Brussels:20261126T220000
 SUMMARY:Rechtenbib – Zaal 1B seat 41
@@ -916,7 +920,7 @@ DESCRIPTION:KURT-reservatie. Vergeet niet in te checken (3 no-shows = 1 wee
 END:VEVENT
 BEGIN:VEVENT
 UID:bib-2026-11-30-1300@studieplanning-ilyas
-DTSTAMP:20261216T161901Z
+DTSTAMP:20261216T212712Z
 DTSTART;TZID=Europe/Brussels:20261130T130000
 DTEND;TZID=Europe/Brussels:20261130T210000
 SUMMARY:Désiré Collen – Leeszaal seat 228
