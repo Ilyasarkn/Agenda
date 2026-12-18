@@ -1,4 +1,4 @@
-import os,csv,datetime as dt
+import os,csv,re,datetime as dt
 HERE=os.path.dirname(os.path.abspath(__file__))
 # Bron: tools/dagplanning.csv (1 rij per dag). Elke dag wordt 1 hele-dag-event.
 rows=list(csv.DictReader(open(os.path.join(HERE,'dagplanning.csv'),encoding='utf-8')))
@@ -19,6 +19,9 @@ for r in rows:
     if r['vast']: parts.append('VAST VANDAAG\n'+r['vast'])
     parts.append('Start: 10 min uit het hoofd opschrijven wat je gisteren leerde, dan pas je Anki-herhalingen (nooit overslaan).\nMethode: eerst de samenvatting leren, dan de Anki van dat hoofdstuk als test.')
     add(f'dag-{d}',r['titel'],'\n\n'.join(parts),d,d+dt.timedelta(1))
+    o=r.get('onderhoud') or ''
+    m=re.match(r'(\d+) min herhaling (.+?): ',o)
+    if m: add(f'herh-{d}',f"Herhaling {m.group(2)} ({m.group(1)} min)",o,d,d+dt.timedelta(1))
 # KURT-bibreservaties (tools/bibmomenten.csv)
 bp=os.path.join(HERE,'bibmomenten.csv')
 if os.path.exists(bp):
